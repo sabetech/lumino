@@ -81,6 +81,7 @@
                                     <option value="SPECIAL_SERVICE_SESSION_ONE">Special Service Session One</option>
                                     <option value="SPECIAL_SERVICE_OPENING_ASSEMBLY">Special Service Opening Assempbly</option>
                                     <option value="SPECIAL_SERVICE">Special Service Closing Assempbly</option>
+                                    <option value="SPECIAL_SERVICE_ARRIVAL">Special Service Arrival</option>
                                 </select>
                             </div>
                         </div>
