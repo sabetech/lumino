@@ -1,6 +1,6 @@
 
 //$root_url = "https://abs-att-back.000webhostapp.com/api/";
-let myRoot_url = "https://anagkazo-backend.firstlovegallery.com/api/admin";
+let myRoot_url = "https://anagkazo-backend.firstlovegallery.com/api/admin/";
 let export_url = "https://anagkazo-backend.firstlovegallery.com/anagkazo/attendance/export?";
 
 let x = {
