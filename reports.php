@@ -82,6 +82,7 @@
                                     <option value="SPECIAL_SERVICE_OPENING_ASSEMBLY">Special Service Opening Assempbly</option>
                                     <option value="SPECIAL_SERVICE">Special Service Closing Assempbly</option>
                                     <option value="SPECIAL_SERVICE_ARRIVAL">Special Service Arrival</option>
+                                    <option value="HOLIDAY_HAPPINESS">Holiday Happiness</option>
                                 </select>
                             </div>
                         </div>
